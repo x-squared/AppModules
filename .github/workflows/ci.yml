@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  dependency-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vulnerability scan
+        run: echo "TODO: add scanner (npm/pip/audit)"
+      - name: Outdated report
+        run: echo "TODO: add outdated dependency report"
+      - name: Lockfile consistency
+        run: echo "TODO: validate lockfiles"
+  dependency-graph-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Graph rule check
+        run: ./scripts/check_dependency_graph.sh
+  appdocs-scope-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: AppDocs scope check
+        run: ./scripts/check_appdocs_scope.sh
+  cross-repo-duplicate-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cross-repo duplicate content check (best-effort)
+        run: ./scripts/check_cross_repo_duplicate_content.sh
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build/Test placeholder
+        run: echo "TODO: wire repo-specific build/test commands"
