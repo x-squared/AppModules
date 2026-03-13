@@ -1,0 +1,11 @@
+---
+description: Keep dependency graph acyclic and explicitly documented
+alwaysApply: true
+---
+
+# Dependency Graph Governance
+
+- Keep high-level module dependencies acyclic.
+- Update dependency checker configuration whenever ownership or integration edges change.
+- Treat dependency guard failures as architecture regressions, not optional warnings.
+- Document intentional dependency changes in module docs and migration notes.

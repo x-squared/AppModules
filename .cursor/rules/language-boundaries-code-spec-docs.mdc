@@ -1,0 +1,10 @@
+---
+description: Language boundaries for code, specifications, and technical documentation
+alwaysApply: true
+---
+
+# Language Boundaries
+
+- Keep machine artifacts and code in English and stable ASCII keys.
+- Keep specifications in German where specification policy requires it.
+- Keep technical documentation language consistent within each document.

@@ -1,0 +1,12 @@
+---
+description: Enforce infrastructure-only ownership in AppModules and keep business logic in app repos
+alwaysApply: true
+---
+
+# Modules vs App Ownership Boundary
+
+- `AppModules` owns reusable infrastructure only (runtime scaffolding, observability primitives, shared technical helpers).
+- `AppModules` must not contain business-domain rules, domain value universes, domain DTO semantics, or app-specific workflow logic.
+- Business repositories (`TPLK-App`, `AppSpec`, `AppStack`, etc.) own domain contracts, DTO meanings, mappings, and workflow orchestration.
+- If a change is reusable and domain-agnostic, place it in `AppModules`; if it embeds domain semantics, place it in the owning app repo.
+- When in doubt, default to app-repo ownership and only extract to `AppModules` after proving cross-app reuse.

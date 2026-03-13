@@ -1,0 +1,10 @@
+---
+description: Cross-repo architecture guidance for external interfaces and integrations
+alwaysApply: true
+---
+
+# External Interfaces Architecture
+
+- Keep external system integrations backend-first with explicit interface modules.
+- Separate transport, mapping, and orchestration responsibilities.
+- Keep ownership and dependency boundaries explicit across repositories when interface logic spans modules.

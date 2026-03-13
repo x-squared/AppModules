@@ -1,0 +1,11 @@
+---
+description: Enforce cross-repo ownership boundaries and anti-copy hygiene
+alwaysApply: true
+---
+
+# Repo Boundary Hygiene
+
+- Avoid copying bounded-context models or feature code across repositories.
+- Shared behavior should be extracted explicitly or consumed via declared interfaces.
+- Keep ownership docs and boundary guard scripts aligned when scope changes.
+- Replace legacy repo tokens/usages consistently when repositories are renamed.

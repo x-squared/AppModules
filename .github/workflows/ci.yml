@@ -10,11 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Vulnerability scan
-        run: echo "TODO: add scanner (npm/pip/audit)"
+        run: 'echo "TODO: add scanner (npm/pip/audit)"'
       - name: Outdated report
-        run: echo "TODO: add outdated dependency report"
+        run: 'echo "TODO: add outdated dependency report"'
       - name: Lockfile consistency
-        run: echo "TODO: validate lockfiles"
+        run: 'echo "TODO: validate lockfiles"'
   dependency-graph-check:
     runs-on: ubuntu-latest
     steps:
@@ -27,6 +27,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: AppDocs scope check
         run: ./scripts/check_appdocs_scope.sh
+  appconnectors-scope-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: AppConnectors scope check
+        run: ./scripts/check_appconnectors_scope.sh
   cross-repo-duplicate-check:
     runs-on: ubuntu-latest
     steps:
@@ -37,5 +43,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build/Test placeholder
-        run: echo "TODO: wire repo-specific build/test commands"
+      - name: AppApiFoundation unit tests
+        run: python3 -m unittest discover -s AppApiFoundation/tests -p "test_*.py"
+      - name: AppConnectors unit tests
+        run: python3 -m unittest discover -s AppConnectors/tests -p "test_*.py"
+      - name: AppObservability unit tests
+        run: python3 -m unittest discover -s AppObservability/tests -p "test_*.py"

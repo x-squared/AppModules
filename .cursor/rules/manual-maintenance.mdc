@@ -1,0 +1,8 @@
+---
+description: Keep manuals in sync with meaningful project changes
+alwaysApply: true
+---
+
+# Manual Maintenance Rule
+
+After implementing changes, evaluate whether documentation/manuals should be updated when behavior or architecture changes.

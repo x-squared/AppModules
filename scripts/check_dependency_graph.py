@@ -13,7 +13,7 @@ from pathlib import Path
 
 TEXT_EXTENSIONS = {".py", ".sh", ".md", ".qmd", ".yml", ".yaml", ".json"}
 SKIP_DIRS = {".git", ".venv", "node_modules", "__pycache__"}
-SCAN_ROOTS = ("AppDocs", "AppI18n", "scripts")
+SCAN_ROOTS = ("AppDocs", "AppI18n", "AppApiFoundation", "AppConnectors", "AppObservability", "scripts")
 LEGACY_REPO_TOKEN = "TPL" + "-App"
 
 # Consumer -> provider edges (high-level ownership intent).
