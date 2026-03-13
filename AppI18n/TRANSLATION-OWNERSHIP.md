@@ -6,7 +6,7 @@ This document defines the first-pass ownership boundaries for split translation 
 
 - `AppStack`: shared platform text (`app`, `common`, `actions`, `navigation`, `sidebar`)
 - `AppSpec`: specification/dev-forum text (`devForum.*`)
-- `TPL-App`: all remaining product/domain keys
+- `TPLK-App`: all remaining product/domain keys
 
 ## Rules
 

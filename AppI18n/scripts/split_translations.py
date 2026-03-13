@@ -4,7 +4,7 @@
 Output bundles:
 - AppStack: shared platform/base keys
 - AppSpec:  dev-forum/spec capability keys
-- TPL-App:  product/domain specific keys
+- TPLK-App: product/domain specific keys
 """
 
 from __future__ import annotations

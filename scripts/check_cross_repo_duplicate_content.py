@@ -15,7 +15,7 @@ RULES = [
     {
         "name": "appdocs-vs-tpl-docs",
         "left": ("AppModules", "AppDocs"),
-        "right": ("TPL-App", "doc"),
+        "right": ("TPLK-App", "doc"),
         "extensions": {".md", ".qmd"},
     },
     {

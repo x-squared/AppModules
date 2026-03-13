@@ -1,12 +1,12 @@
 # AppDocs Scope Reduction Plan
 
-This module currently still contains copied product manuals from `TPL-App`.
+This module currently still contains copied product manuals from `TPLK-App`.
 
 ## Target state
 
 - `AppModules/AppDocs` contains only shared doc tooling/templates/conventions.
 - Product manuals live only in product repos:
-  - `TPL-App/doc`
+  - `TPLK-App/doc`
   - `AppSpec/doc`
   - `My-RPA/doc` (when introduced)
 
